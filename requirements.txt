@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pydantic-settings
+redis
+openai
+python-dotenv
+python-json-logger
